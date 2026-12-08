@@ -1,0 +1,16 @@
+# Dependensi
+node_modules/
+
+# Hasil build
+dist/
+
+# Database lokal (dibuat otomatis oleh Backend/db.js)
+*.db
+*.sqlite
+*.sqlite3
+
+# Rahasia dan log
+.env
+.env.*
+!.env.example
+*.log
